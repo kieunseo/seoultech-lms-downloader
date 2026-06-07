@@ -1,0 +1,9 @@
+[project]
+name = "seoultech-lms-downloader"
+version = "0.1.0"
+description = "서울과학기술대학교 eclass 강의 다운로더"
+requires-python = ">=3.9"
+dependencies = [
+    "PyQt5>=5.15",
+    "selenium>=4.0",
+]
